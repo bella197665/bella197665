@@ -1,8 +1,5 @@
 ## Hi there 👋
-
-<!--
-**bella197665/bella197665** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+hghgfhghgfh
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
